@@ -1,0 +1,209 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* MOBILE FIRST */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.5;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
+    padding: 1rem;
+}
+
+/* HEADER */
+header {
+    background-color: #222;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.5rem;
+}
+
+/* NAVIGATION (Mobile) */
+.menu-icon {
+    font-size: 1.8rem;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: none;
+    flex-direction: column;
+}
+
+.nav-links li {
+    margin: 10px 0;
+}
+
+nav a {
+    color: #ffcc00;
+    text-decoration: none;
+    padding: 10px;
+    display: inline-block;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* SECTIONS */
+section {
+    padding: 1.5rem;
+    margin: 1rem 0;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/* ABOUT */
+.about-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    max-width: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* SKILLS (Flexbox) */
+.skills-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* LISTS */
+ul, ol {
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #222;
+    color: white;
+}
+
+/* TOUCH TARGETS */
+a {
+    min-width: 44px;
+    min-height: 44px;
+}
+
+/* ========================= */
+/* TABLET (769px+) */
+/* ========================= */
+@media (min-width: 769px) {
+
+    body {
+        font-size: 1rem;
+    }
+
+    .container {
+        max-width: 90%;
+        margin: auto;
+    }
+
+    /* NAVBAR */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu-icon {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    /* ABOUT */
+    .about-box {
+        flex-direction: row;
+        text-align: left;
+        gap: 20px;
+    }
+
+    /* SKILLS GRID */
+    .skills-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ========================= */
+/* DESKTOP (1025px+) */
+/* ========================= */
+@media (min-width: 1025px) {
+
+    .container {
+        max-width: 1200px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    /* SKILLS GRID */
+    .skills-list {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+.projects {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 769px) {
+  .projects {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1025px) {
+  .projects {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+@media (min-width: 1025px) {
+  .container {
+    max-width: 1200px;
+  }
+}
+.about {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
